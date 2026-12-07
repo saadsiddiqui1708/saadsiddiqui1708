@@ -1,6 +1,6 @@
 # Hi, I'm Saad Siddiqui 
 
-🎓 **B.Tech CSE (Pre-final Year) @ VIT Chennai** 
+🎓 **B.Tech CSE (Final Year) @ VIT Chennai** 
 <br>
 🤖 **Exploring AI Agents, Startups & Social Impact** 
 
